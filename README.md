@@ -1,16 +1,21 @@
-## Hi there 👋
+# Sypherx316
 
-<!--
-**Sypherx316/Sypherx316** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I make **[OpenJam Online](https://github.com/Sypherx316/OpenJam-Online)**: online play for **NBA JAM: On Fire Edition** on PC.
 
-Here are some ideas to get you started:
+## OpenJam Online 2.0
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Friends, invites and rooms inside the game
+- Voice chat
+- Online mods (everyone uses the same one)
+- Road Trip co-op (experimental)
+- Windows and Linux
+
+**[Download the latest release](https://github.com/Sypherx316/OpenJam-Online/releases/latest)**
+
+No game files are included. You need your own copy of the game.
+
+## Credits
+
+OpenJam Online is based on [OpenJam](https://github.com/GTTeancum/OpenJam) by [GTTeancum](https://github.com/GTTeancum), who created the native PC port.
+
+Not affiliated with or endorsed by EA, the NBA or Microsoft.
